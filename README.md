@@ -1,8 +1,5 @@
-# 👋 Hi, I'm Shubham
-
-
 ## 👋 Hi there! I'm Shubham Chougule
-![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=1E90FF&width=600&lines=Data+Analyst+|+Problem+Solver;Aspiring+Python+Developer+%26+Web+Development;Software+Engineer)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=22&pause=1000&color=1E90FF&width=600&lines=Data+Analyst;Aspiring+Python+Developer+%26+Web+Developer;Software+Engineer)
 
 ## 🚀 About Me
 🔹 *Data Analyst | Aspiring Python Developer | Web Developer | Problem Solver*  
